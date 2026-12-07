@@ -4,7 +4,7 @@
 
 ---
 
-Building things at the intersection of LLM inference and agents. Final-year CSE, founding AI engineer at [Zoven.ai](https://zoven.ai).
+Building things at the intersection of LLM inference and agents. Founding AI engineer at [Zoven.ai](https://zoven.ai).
 
 Based in Bengaluru. Ubuntu since 13 and for life. Interested in why any of this matters, someone told me I talk like Socrates(I talk like Plato with a hint of Camus though).
 
