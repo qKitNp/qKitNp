@@ -4,7 +4,7 @@
 
 ---
 
-Building things at the intersection of LLM infrastructure and agents. Final-year CSE, interning as an Applied AI Engineer at [Zoven.ai](https://zoven.ai).
+Building things at the intersection of LLM inference and agents. Final-year CSE, founding AI engineer at [Zoven.ai](https://zoven.ai).
 
 Based in Bengaluru. Ubuntu since 13 and for life. Interested in why any of this matters, someone told me I talk like Socrates(I talk like Plato with a hint of Camus though).
 
@@ -24,11 +24,17 @@ Based in Bengaluru. Ubuntu since 13 and for life. Interested in why any of this 
 
 ---
 
+## open source
+
+Contributing to [Ardia](https://github.com/ardia-browser/ardia), a Chromium browser with Arc's sidebar and a CLI for your own agents.
+
+---
+
 ## stack
 
 Python, Go, TypeScript, Linux. Some Rust when I'm feeling optimistic.
 
-Interested in agent architecture, agentic infra, and multi-tenant LLM systems.
+Interested in agent architecture, agentic inference, and multi-tenant LLM systems.
 
 ---
 
