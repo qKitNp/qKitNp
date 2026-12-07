@@ -32,5 +32,3 @@ Interested in agent architecture, agentic infra, and multi-tenant LLM systems.
 
 [pranjal19@pm.me](mailto:pranjal19@pm.me) &nbsp;·&nbsp; [curiousabout.me](https://curiousabout.me)
 
-
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=qKitNp&theme=1)](https://git-wrapped.com/profiles/qKitNp?theme=1)
