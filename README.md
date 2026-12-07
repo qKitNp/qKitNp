@@ -6,7 +6,7 @@
 
 Building things at the intersection of LLM infrastructure and agents. Final-year CSE, interning as an Applied AI Engineer at [Zoven.ai](https://zoven.ai).
 
-Based in Bengaluru. Linux since 16 and for life. Interested in why any of this matters, someone told me I talk like Socrates(I talk like Plato with a hint of Camus though).
+Based in Bengaluru. Ubuntu since 13 and for life. Interested in why any of this matters, someone told me I talk like Socrates(I talk like Plato with a hint of Camus though).
 
 ---
 
