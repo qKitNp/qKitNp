@@ -1,6 +1,8 @@
+# [pranjal](https://curiousabout.me/)
+
 <img src="assets/portrait.jpg" alt="Illustrated portrait in a cosy café" width="100%" />
 
-# [pranjal](https://curiousabout.me/)
+---
 
 Building things at the intersection of LLM infrastructure and agents. Final-year CSE, interning as an Applied AI Engineer at [Zoven.ai](https://zoven.ai).
 
