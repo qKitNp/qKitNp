@@ -28,6 +28,8 @@ Based in Bengaluru. Ubuntu since 13 and for life. Interested in why any of this 
 
 Contributing to [Ardia](https://github.com/ardia-browser/ardia), a Chromium browser with Arc's sidebar and a CLI for your own agents.
 
+While reading papers in [Darkline](https://github.com/anomalyco/darkline), I noticed each tap of the spacebar pushed the next page a little lower. I [co-authored the fix](https://github.com/anomalyco/darkline/pull/918).
+
 ---
 
 ## stack
